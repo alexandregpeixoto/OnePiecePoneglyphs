@@ -1,0 +1,21 @@
+mapping_id,symbol_id,target_type,target_value,language,confidence,source,status,notes
+MAP_SUGGESTED_0011,PON_0006,japanese_token,へと,ja,0.07,"anchor_alignment:WEB_0033:btt,ltr,ttb",suggested,"Support=3; directions=btt,ltr,ttb. Weak candidate; promote to reviewed/manual only after visual validation."
+MAP_SUGGESTED_0005,PON_0002,japanese_token,ゴール・D・ロジャー,ja,0.0656,"anchor_alignment:WEB_0033:btt,ltr,ttb",suggested,"Support=3; directions=btt,ltr,ttb. Weak candidate; promote to reviewed/manual only after visual validation."
+MAP_SUGGESTED_0016,PON_0029,japanese_token,を,ja,0.0656,"anchor_alignment:WEB_0033:btt,ltr,ttb",suggested,"Support=3; directions=btt,ltr,ttb. Weak candidate; promote to reviewed/manual only after visual validation."
+MAP_SUGGESTED_0007,PON_0003,japanese_token,我,ja,0.0467,"anchor_alignment:WEB_0033:btt,ltr,ttb",suggested,"Support=3; directions=btt,ltr,ttb. Weak candidate; promote to reviewed/manual only after visual validation."
+MAP_SUGGESTED_0013,PON_0007,japanese_token,この文,ja,0.0467,"anchor_alignment:WEB_0033:btt,ltr,ttb",suggested,"Support=3; directions=btt,ltr,ttb. Weak candidate; promote to reviewed/manual only after visual validation."
+MAP_SUGGESTED_0001,PON_0001,japanese_token,導く,ja,0.0437,"anchor_alignment:WEB_0033:btt,ltr,ttb",suggested,"Support=3; directions=btt,ltr,ttb. Weak candidate; promote to reviewed/manual only after visual validation."
+MAP_SUGGESTED_0002,PON_0001,japanese_token,海賊,ja,0.0437,"anchor_alignment:WEB_0033:btt,ltr,ttb",suggested,"Support=3; directions=btt,ltr,ttb. Weak candidate; promote to reviewed/manual only after visual validation."
+MAP_SUGGESTED_0009,PON_0003,japanese_token,至り,ja,0.0437,"anchor_alignment:WEB_0033:btt,ltr,ttb",suggested,"Support=3; directions=btt,ltr,ttb. Weak candidate; promote to reviewed/manual only after visual validation."
+MAP_SUGGESTED_0015,PON_0023,japanese_token,最果て,ja,0.0437,"anchor_alignment:WEB_0033:btt,ltr,ttb",suggested,"Support=3; directions=btt,ltr,ttb. Weak candidate; promote to reviewed/manual only after visual validation."
+MAP_SUGGESTED_0019,PON_0088,japanese_token,ここに,ja,0.0437,"anchor_alignment:WEB_0033:btt,ltr,ttb",suggested,"Support=3; directions=btt,ltr,ttb. Weak candidate; promote to reviewed/manual only after visual validation."
+MAP_SUGGESTED_0006,PON_0002,japanese_token,我,ja,0.07,anchor_alignment:WEB_0033:rtl,suggested,Support=1; directions=rtl. Weak candidate; promote to reviewed/manual only after visual validation.
+MAP_SUGGESTED_0010,PON_0006,japanese_token,この文,ja,0.07,anchor_alignment:WEB_0033:rtl,suggested,Support=1; directions=rtl. Weak candidate; promote to reviewed/manual only after visual validation.
+MAP_SUGGESTED_0003,PON_0002,japanese_token,へと,ja,0.0467,anchor_alignment:WEB_0033:rtl,suggested,Support=1; directions=rtl. Weak candidate; promote to reviewed/manual only after visual validation.
+MAP_SUGGESTED_0004,PON_0002,japanese_token,を,ja,0.0437,anchor_alignment:WEB_0033:rtl,suggested,Support=1; directions=rtl. Weak candidate; promote to reviewed/manual only after visual validation.
+MAP_SUGGESTED_0012,PON_0006,japanese_token,ゴール・D・ロジャー,ja,0.0437,anchor_alignment:WEB_0033:rtl,suggested,Support=1; directions=rtl. Weak candidate; promote to reviewed/manual only after visual validation.
+MAP_SUGGESTED_0014,PON_0014,japanese_token,至り,ja,0.0437,anchor_alignment:WEB_0033:rtl,suggested,Support=1; directions=rtl. Weak candidate; promote to reviewed/manual only after visual validation.
+MAP_SUGGESTED_0017,PON_0029,japanese_token,最果て,ja,0.0437,anchor_alignment:WEB_0033:rtl,suggested,Support=1; directions=rtl. Weak candidate; promote to reviewed/manual only after visual validation.
+MAP_SUGGESTED_0018,PON_0064,japanese_token,ここに,ja,0.0437,anchor_alignment:WEB_0033:rtl,suggested,Support=1; directions=rtl. Weak candidate; promote to reviewed/manual only after visual validation.
+MAP_SUGGESTED_0020,PON_0106,japanese_token,導く,ja,0.0437,anchor_alignment:WEB_0033:rtl,suggested,Support=1; directions=rtl. Weak candidate; promote to reviewed/manual only after visual validation.
+MAP_SUGGESTED_0008,PON_0003,japanese_token,海賊,ja,0.0219,anchor_alignment:WEB_0033:rtl,suggested,Support=1; directions=rtl. Weak candidate; promote to reviewed/manual only after visual validation.

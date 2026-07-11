@@ -1,0 +1,289 @@
+{
+  "image": "D:\\AI Software\\Projetos\\OnePiecePoneglyphs\\.codex-remote-attachments\\019f2df9-4223-7060-b1e6-a9dd7f854f03\\7cbae130-9b78-4862-b30a-a2bb73692d96\\1-Photo-1.jpg",
+  "size": [
+    1280,
+    718
+  ],
+  "warp_size": [
+    486,
+    560
+  ],
+  "components_kept": 204,
+  "lines_detected": 1,
+  "unique_symbols": 42,
+  "conservative_active_mappings": 0,
+  "suggestion_active_mappings": 11,
+  "weak_coverage": 0.03431372549019608,
+  "top_symbols": [
+    [
+      "PON_0042",
+      34
+    ],
+    [
+      "PON_0063",
+      32
+    ],
+    [
+      "PON_0051",
+      21
+    ],
+    [
+      "PON_0055",
+      16
+    ],
+    [
+      "PON_0013",
+      8
+    ],
+    [
+      "PON_0030",
+      7
+    ],
+    [
+      "PON_0044",
+      6
+    ],
+    [
+      "PON_0017",
+      5
+    ],
+    [
+      "PON_0031",
+      5
+    ],
+    [
+      "PON_0039",
+      5
+    ],
+    [
+      "PON_0071",
+      5
+    ],
+    [
+      "PON_0079",
+      5
+    ]
+  ],
+  "top_weak_tokens": [
+    [
+      "へと",
+      3
+    ],
+    [
+      "最果て",
+      2
+    ],
+    [
+      "この文",
+      1
+    ],
+    [
+      "至り",
+      1
+    ]
+  ],
+  "best_catalog_matches": [
+    {
+      "image_id": "LOCAL_0002",
+      "filename": "2.webp",
+      "hamming": 1
+    },
+    {
+      "image_id": "WEB_0039",
+      "filename": "fandom_022_Wano_Road_Poneglyph.png",
+      "hamming": 17
+    },
+    {
+      "image_id": "LOCAL_0013",
+      "filename": "14.webp",
+      "hamming": 23
+    },
+    {
+      "image_id": "LOCAL_0001",
+      "filename": "1.webp",
+      "hamming": 23
+    },
+    {
+      "image_id": "WEB_0026",
+      "filename": "fandom_009_Non-Canon_Poneglyph.png",
+      "hamming": 23
+    },
+    {
+      "image_id": "WEB_0021",
+      "filename": "fandom_004_Coastal_Ruins_Poneglyph.png",
+      "hamming": 23
+    },
+    {
+      "image_id": "WEB_0032",
+      "filename": "fandom_015_Roger_Pirates_s_Poneglyph.png",
+      "hamming": 24
+    },
+    {
+      "image_id": "LOCAL_0010",
+      "filename": "12.avif",
+      "hamming": 28
+    }
+  ],
+  "output_dir": "D:\\AI Software\\Projetos\\OnePiecePoneglyphs\\data\\inference\\photo1_zou_poneglyph",
+  "visual_rows_detected": 4,
+  "main_components": 200,
+  "main_weak_mapped": 5,
+  "main_weak_coverage": 0.025,
+  "row_component_counts": [
+    {
+      "line_no": 2,
+      "component_count": 15,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 3,
+      "component_count": 13,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 4,
+      "component_count": 14,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 5,
+      "component_count": 158,
+      "weak_mapped_count": 5,
+      "weak_coverage": 0.03164556962025317
+    }
+  ],
+  "symbolic_transcription_head": "PON_0044 PON_0024 PON_0013 PON_0055 PON_0063 PON_0042 PON_0063 PON_0011 PON_0042 PON_0051 PON_0042 PON_0071 PON_0079 PON_0040 PON_0042 PON_0044 PON_0055 PON_0055 PON_0063 PON_0042 PON_0055 PON_0063 PON_0063 PON_0063 PON_0051 PON_0063 PON_0051 PON_0063 PON_0013 PON_0024 PON_0044 PON_0055 PON_0055 PON_0063 PON_0055 PON_0063 PON_0042 PON_0042 PON_0063 PON_0063 PON_0051 PON_0055 PON_0023 PON_0013 PON_0017 PON_0017 PON_0027 PON_0034 PON_0031 PON_0027 PON_0066 PON_0044 PON_0066 PON_0031 PON_0011 PON_0",
+  "weak_preview_head": "? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 最果て ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 最果て ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? この文 ? ? ? ? ? ? ? ? ? ? ? ? へと ? へと",
+  "grid_rows_detected": 12,
+  "grid_components": 183,
+  "grid_weak_mapped": 0,
+  "grid_weak_coverage": 0.0,
+  "grid_row_component_counts": [
+    {
+      "line_no": 1,
+      "component_count": 14,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 2,
+      "component_count": 13,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 3,
+      "component_count": 14,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 4,
+      "component_count": 16,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 5,
+      "component_count": 17,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 6,
+      "component_count": 16,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 7,
+      "component_count": 13,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 8,
+      "component_count": 16,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 9,
+      "component_count": 15,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 10,
+      "component_count": 16,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 11,
+      "component_count": 14,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    },
+    {
+      "line_no": 12,
+      "component_count": 19,
+      "weak_mapped_count": 0,
+      "weak_coverage": 0.0
+    }
+  ],
+  "grid_symbolic_transcription_head": "PON_0044 PON_0024 PON_0013 PON_0055 PON_0063 PON_0042 PON_0063 PON_0042 PON_0051 PON_0042 PON_0071 PON_0079 PON_0040 PON_0042 / PON_0044 PON_0055 PON_0055 PON_0063 PON_0042 PON_0055 PON_0063 PON_0063 PON_0063 PON_0051 PON_0063 PON_0051 PON_0063 / PON_0013 PON_0024 PON_0044 PON_0055 PON_0055 PON_0063 PON_0055 PON_0063 PON_0042 PON_0042 PON_0063 PON_0063 PON_0051 PON_0055 / PON_0027 PON_0034 PON_0039 PON_0055 PON_0055 PON_0058 PON_0036 PON_0063 PON_0063 PON_0063 PON_0042 PON_0042 PON_0051 PON_0042 PON_0079 PON_0063",
+  "grid_weak_preview_by_line": [
+    {
+      "line_no": 1,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 2,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 3,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 4,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 5,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 6,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 7,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 8,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 9,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 10,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 11,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ? ?"
+    },
+    {
+      "line_no": 12,
+      "weak_preview": "? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?"
+    }
+  ]
+}

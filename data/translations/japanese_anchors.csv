@@ -1,0 +1,5 @@
+anchor_id,filename_contains,canon_status,japanese_text,romanization,english_gloss,notes,anchor_tokens
+ANCHOR_ROGER_SKYPIEA_001,Roger_s_Message_on_Skypiea_s_Poneglyph,context_supported_official_phrase_not_glyph_deciphered,"我ここに至り この文を最果てへと導く
+海賊 ゴール・D・ロジャー","Ware koko ni itari, kono bun o saihate e to michibiku.
+Kaizoku, Goru Di Roja.","I have come here and will lead this passage to the very end.
+Pirate Gol D. Roger.",Use as a Japanese-first alignment target. Do not treat this as a solved glyph-by-glyph decipherment.,我|ここに|至り|この文|を|最果て|へと|導く|海賊|ゴール・D・ロジャー
